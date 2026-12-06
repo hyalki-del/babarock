@@ -15,14 +15,34 @@
     "key": "Em"
   },
   {
-    "title": "Sari Cizmeli Mehmet Aga",
-    "artist": "Kurban",
-    "key": "F#m"
+    "title": "Give In To Me",
+    "artist": "Three Days Grace",
+    "key": "Am"
+  },
+  {
+    "title": "Burning Heart",
+    "artist": "Survivor",
+    "key": "Em"
+  },
+  {
+    "title": "Sometimes I Feel Like Screaming",
+    "artist": "Deep Purple",
+    "key": "Dm"
+  },
+  {
+    "title": "Every Breath You Take",
+    "artist": "The Police",
+    "key": "Ab"
   },
   {
     "title": "Wasting Love",
     "artist": "Iron Maiden",
     "key": "Em"
+  },
+  {
+    "title": "Sari Cizmeli Mehmet Aga",
+    "artist": "Kurban",
+    "key": "F#m"
   },
   {
     "title": "Kryptonite",
@@ -37,11 +57,6 @@
   {
     "title": "Its My Life",
     "artist": "Bon Jovi",
-    "key": "Am"
-  },
-  {
-    "title": "Give In To Me",
-    "artist": "Three Days Grace",
     "key": "Am"
   },
   {
@@ -63,11 +78,6 @@
     "title": "You Give Love A Bad Name",
     "artist": "Bon Jovi",
     "key": "Am"
-  },
-  {
-    "title": "Sometimes I Feel Like Screaming",
-    "artist": "Deep Purple",
-    "key": "Dm"
   },
   {
     "title": "No Prayer For The Dying",
@@ -140,11 +150,6 @@
     "key": "Am"
   },
   {
-    "title": "Burning Heart",
-    "artist": "Survivor",
-    "key": "Em"
-  },
-  {
     "title": "The Final Countdown",
     "artist": "Europe",
     "key": "Am"
@@ -168,10 +173,5 @@
     "title": "Ele Gune Karsi",
     "artist": "MF&Ouml;",
     "key": "N/A"
-  },
-  {
-    "title": "Every Breath You Take",
-    "artist": "The Police",
-    "key": "Ab"
   }
 ]
